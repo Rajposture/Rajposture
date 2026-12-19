@@ -1,188 +1,187 @@
-<!-- ═══════════ ANIMATED HEADER ═══════════ -->
+<!-- Before committing, replace YOUR-EMAIL and YOUR-LINKEDIN (search this file for "YOUR-"). -->
+
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=260&section=header&text=Hi,%20I'm%20Raj%20👋&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20·%20MERN%20·%20AI%20Integrations&descSize=20&descAlignY=58&animation=twinkling" alt="Raj - Full-Stack Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:10B981&height=230&section=header&text=Raj&fontSize=84&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20AI%20Integrations&descSize=20&descAlignY=58&animation=fadeIn" alt="Raj, Full-Stack Developer" />
 </p>
 
-<!-- ═══════════ TYPING INTRO ═══════════ -->
 <p align="center">
-  <a href="https://github.com/YOUR-USERNAME">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=50&lines=🚀+I+ship+production+web+apps+end+to+end;⚛️+React+·+Node.js+·+MongoDB+·+Socket.IO;🤖+Real-time+systems+%26+AI-powered+products;💼+Open+to+full-time+roles+—+let's+talk!" alt="Typing tagline" />
+  <a href="https://github.com/Rajposture">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1100&color=6366F1&center=true&vCenter=true&width=720&height=40&lines=Full-stack+developer+who+ships+to+production;React+%7C+Node.js+%7C+MongoDB+%7C+Socket.IO;Real-time+systems+and+AI-powered+products;Open+to+full-time+roles" alt="Full-stack developer who ships to production. Open to full-time roles." />
   </a>
 </p>
 
-<!-- ═══════════ BADGES ═══════════ -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Hire%20Me-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://YOUR-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20work-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to work" />
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Hire%20Me-10B981?style=for-the-badge" alt="Email" /></a>
+  <a href="https://github.com/Rajposture?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0F172A?style=for-the-badge" alt="GitHub repositories" /></a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20work-10B981?style=for-the-badge" alt="Open to work" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile%20views&color=4F46E5&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/YOUR-USERNAME?label=Followers&style=flat-square&color=06B6D4" alt="Followers" />
-</p>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🧑‍💻 About me
-
-<table>
-<tr>
-<td width="58%" valign="top">
+## About
 
 ```js
 const raj = {
   role: "Full-Stack Developer (MERN)",
-  location: "Mumbai, India 🇮🇳",
-  focus: ["Real-time apps", "AI integrations", "Production-ready UI"],
-  currentlyBuilding: "InterVue — a live interview platform",
-  lookingFor: "Full-stack / frontend roles · remote or Mumbai",
-  funFact: "I debug faster with chai ☕",
+  location: "Mumbai, India",
+  strengths: ["Real-time apps", "AI integrations", "Polished, production-ready UI"],
+  shipped: ["InterVue", "TruthLens AI", "ClassMark", "PrimeCart"],
+  lookingFor: "Full-time full-stack or frontend roles",
 };
 ```
 
-I build **complete products, not just screens**: database design, APIs, auth, real-time features, and the polished interface on top. I care about clean architecture, tight visual hierarchy, and shipping things that actually run in production.
-
-</td>
-<td width="42%" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="0" height="0" alt="" />
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding animation" />
-</td>
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🚀 Featured projects
+I design, build, and deploy complete products: database schema, APIs, auth, real-time features, and the interface on top. I care about clean architecture, tight visual hierarchy, and software that holds up in production.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🎥 InterVue</h3>
-      <p>Live interview platform with video sessions, candidate and admin dashboards, and real-time notifications.</p>
-      <ul>
-        <li>Custom video call UI on the Stream SDK</li>
-        <li>Socket.IO notifications with Clerk token auth</li>
-        <li>MongoDB aggregation pipelines for analytics</li>
-        <li>Gemini and Anthropic API integrations</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
-        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248" />
-        <img src="https://img.shields.io/badge/Socket.IO-0F172A?style=flat-square&logo=socketdotio&logoColor=white" />
-      </p>
-      <a href="https://intervue.site"><img src="https://img.shields.io/badge/Live%20Demo-→-4F46E5?style=for-the-badge" alt="Live demo" /></a>
+    <td width="33%" valign="top">
+      <b>End-to-end ownership</b><br/>
+      Schema, API, auth, deployment, and UI. I have shipped products across every layer of the stack.
     </td>
-    <td width="50%" valign="top">
-      <h3>🔍 TruthLens AI</h3>
-      <p>RAG-based fact-verification platform that checks claims against indexed sources using retrieval and local LLMs.</p>
-      <ul>
-        <li>Vector search with ChromaDB</li>
-        <li>Local inference through Ollama</li>
-        <li>Neon PostgreSQL for persistence</li>
-        <li>Clerk authentication</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1" />
-      </p>
-      <a href="https://YOUR-TRUTHLENS-LINK"><img src="https://img.shields.io/badge/Live%20Demo-→-4F46E5?style=for-the-badge" alt="Live demo" /></a>
+    <td width="33%" valign="top">
+      <b>Real-time and AI</b><br/>
+      Socket.IO notifications, video calls on the Stream SDK, and LLM features built on Groq, Gemini, and Anthropic, plus a BM25 retrieval pipeline.
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📋 ClassMark</h3>
-      <p>Attendance management system with secure authentication and a hardened Express middleware stack.</p>
-      <ul>
-        <li>JWT auth with centralized error handling</li>
-        <li>OTP verification flow</li>
-        <li>Role-based access</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248" />
-      </p>
-      <a href="https://class-mark.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-→-4F46E5?style=for-the-badge" alt="Live demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 PrimeCart</h3>
-      <p>Amazon-inspired e-commerce storefront with an admin panel, auth, and smooth client-side state management.</p>
-      <ul>
-        <li>Zustand state management</li>
-        <li>React Router multi-page flow</li>
-        <li>Framer Motion transitions</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Zustand-0F172A?style=flat-square&logo=react&logoColor=white" />
-        <img src="https://img.shields.io/badge/Framer%20Motion-0F172A?style=flat-square&logo=framer&logoColor=white" />
-      </p>
-      <a href="https://prime-cart-tau.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-→-4F46E5?style=for-the-badge" alt="Live demo" /></a>
+    <td width="33%" valign="top">
+      <b>Production polish</b><br/>
+      Loading states, animation, consistent visual systems, and refactors like splitting a 3,150-line component into 14 modules.
     </td>
   </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+---
 
-## 🛠️ Tech stack
+## Featured projects
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>InterVue</h3>
+      <p>Interview platform with live video sessions, separate admin and candidate dashboards, real-time notifications, and AI-powered features. Live in production.</p>
+      <ul>
+        <li>Custom video call interface built on the Stream SDK, with fully themed controls</li>
+        <li>Real-time notification system on Socket.IO, authenticated with Clerk tokens</li>
+        <li>Admin analytics built on MongoDB aggregation pipelines</li>
+        <li>AI features powered by the Gemini and Anthropic APIs</li>
+        <li>Skeleton loading states and Framer Motion animation across both dashboards</li>
+        <li>Refactored a ~3,150-line session page into 14 focused modules and hooks</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Socket.IO-0F172A?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+        <img src="https://img.shields.io/badge/Clerk-0F172A?style=flat-square" alt="Clerk" />
+        <img src="https://img.shields.io/badge/Stream%20SDK-0F172A?style=flat-square" alt="Stream SDK" />
+        <img src="https://img.shields.io/badge/Framer%20Motion-0F172A?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+      </p>
+      <p><a href="https://intervue.site"><b>Visit intervue.site</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>TruthLens AI</h3>
+      <p>Full-stack fact-checking app. Submit a claim and get a verdict (verified, false, misleading, or unverified) with a confidence gauge.</p>
+      <ul>
+        <li>BM25 retrieval over an uploaded knowledge base with drag-and-drop</li>
+        <li>Tavily web-search fallback that triggers only when local evidence is thin, guarded by keyword-overlap scoring</li>
+        <li>Streaming assistant over SSE, powered by <code>gpt-oss-120b</code> on Groq</li>
+        <li>Replaced a ChromaDB and torch stack with BM25 to fit free-tier hosting</li>
+        <li>Next.js dashboard with a Recharts verdict history</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+        <img src="https://img.shields.io/badge/Groq-0F172A?style=flat-square" alt="Groq" />
+        <img src="https://img.shields.io/badge/Tavily-0F172A?style=flat-square" alt="Tavily" />
+      </p>
+      <!-- Add your TruthLens link, then remove the comment markers around the next line: -->
+      <!-- <p><a href="https://YOUR-TRUTHLENS-URL"><b>Visit TruthLens AI</b></a></p> -->
+    </td>
+    <td width="50%" valign="top">
+      <h3>Auto-Repair Platform</h3>
+      <p>Web app for an auto-repair business. Customers upload damage photos, an AI vision model estimates the repair, and staff manage requests from an admin dashboard.</p>
+      <ul>
+        <li>AI damage assessment returning severity, cost range in INR, repair time, and a per-part breakdown</li>
+        <li>Supabase backend with a 15-table schema and role-based Row Level Security</li>
+        <li>Staff-only dashboard with a request pipeline: New, Contacted, Booked, Closed</li>
+        <li>Customer submissions need no login, and admin routes are protected by Next.js middleware</li>
+        <li>Built as a PWA</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+        <img src="https://img.shields.io/badge/OpenRouter-0F172A?style=flat-square" alt="OpenRouter" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ClassMark</h3>
+      <p>Full-stack attendance management system. Live in production.</p>
+      <ul>
+        <li>JWT-based authentication with proper error handling</li>
+        <li>OTP verification flow</li>
+        <li>Debugged and hardened an Express middleware stack, including a ghost-account bug</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/JWT-0F172A?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      </p>
+      <p><a href="https://class-mark.vercel.app"><b>Visit ClassMark</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>PrimeCart</h3>
+      <p>E-commerce storefront with an Amazon-inspired interface, login, and an admin page. Live in production.</p>
+      <ul>
+        <li>Amazon-inspired UI across the navbar, home, login, and admin screens</li>
+        <li>Global state with Zustand and routing with React Router</li>
+        <li>Framer Motion animation with a dark and emerald theme</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Zustand-0F172A?style=flat-square" alt="Zustand" />
+        <img src="https://img.shields.io/badge/React%20Router-0F172A?style=flat-square&logo=reactrouter&logoColor=CA4245" alt="React Router" />
+        <img src="https://img.shields.io/badge/Framer%20Motion-0F172A?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+      </p>
+      <p><a href="https://prime-cart-tau.vercel.app"><b>Visit PrimeCart</b></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech stack
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,mongodb,postgres,git,github,vercel,postman&perline=7&theme=dark" alt="Tech stack" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,ts,js,tailwind,nodejs,express,python,mongodb,postgres,supabase,git,github,vercel&perline=15" alt="Tech stack icons" />
 </p>
+
+| Area | Technologies |
+|---|---|
+| Frontend | React, Next.js, Vite, TypeScript, JavaScript, Tailwind CSS, Framer Motion, Zustand, React Router, Recharts |
+| Backend | Node.js, Express, Python, REST APIs, Socket.IO, Server-Sent Events, JWT, Clerk |
+| Data | MongoDB (aggregation pipelines), PostgreSQL (Supabase, Row Level Security) |
+| AI | Groq, Gemini API, Anthropic API, OpenRouter, BM25 retrieval, RAG, Tavily search |
+| Tools | Git, GitHub, Vercel |
+
+---
+
+## Let's work together
+
+I'm actively looking for a full-time full-stack or frontend role. If you are hiring, send me a message and I will reply quickly.
 
 <p align="center">
-  <b>🤖 AI & Real-time:</b> Gemini API · Anthropic API · Ollama · RAG · ChromaDB · Socket.IO · Stream SDK<br/>
-  <b>🔐 Auth & Tooling:</b> Clerk · JWT · Framer Motion · Zustand
+  <a href="mailto:YOUR-EMAIL"><b>YOUR-EMAIL</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/Rajposture"><b>GitHub</b></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 📊 GitHub activity
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true&background=0F172A&ring=818CF8&fire=06B6D4&currStreakLabel=818CF8" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR-USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=tokyo-night&hide_border=true&bg_color=0F172A&color=818CF8&line=06B6D4&point=ffffff&area=true" alt="Contribution graph" />
-</p>
-
-<!-- 🐍 Snake eating contributions (auto-updated by GitHub Action) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
-  </picture>
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🤝 Let's work together
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=600&lines=Hiring%3F+I+reply+fast+⚡;Full-stack+%2F+Frontend+·+Remote+or+Mumbai" alt="Hire me" />
-</p>
-
-<p align="center">
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email%20me-YOUR--EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
-<!-- ═══════════ ANIMATED FOOTER ═══════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:0F172A&height=120&section=footer&animation=twinkling" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:10B981&height=110&section=footer" alt="" />
